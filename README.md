@@ -13,6 +13,6 @@
 
 Hi and welcome on my Github profile !
 
-I am a student at [ENS Paris-Saclay](https://ens-paris-saclay.fr/) (France), currently persuing a Master 1 of Mathematics. I'm interested in a wide range of Mathematics, but my interests are growing towards applied and computational Mathematics. 
+I am a student at [ENS Paris-Saclay](https://ens-paris-saclay.fr/) (France), currently persuing a [Master 2 of Mathematics](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/masters/master-mathematiques-et-applications-offre-2025-6). My academic interests mainly include probability theory, stochastic analysis on manifolds, weak convergence of probability measures, ergodic theory, geometric numerical integration and computational probability, and other math subjects. 
 
-Visit my [web page](https://perso.eleves.ens-rennes.fr/people/amar.ahmane) for academic info/content.
+Visit my [web page](https://pommebleue.github.io) for academic info/content.
